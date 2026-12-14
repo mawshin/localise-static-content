@@ -12,9 +12,16 @@
   "license": "ISC",
   "homepage": "index.html",
   "devDependencies": {
-    "gulp": "^3.9.1",
-    "gulp-foreach": "^0.1.0",
-    "gulp-html-i18n": "^0.6.5",
-    "gulp-zip": "^4.0.0"
+    "gulp": "^5.0.1",
+    "gulp-html-i18n": "^0.16.0",
+    "gulp-zip": "^6.1.0"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "overrides": {
+    "yamljs": {
+      "glob": "^15.0.3"
+    }
   }
 }
